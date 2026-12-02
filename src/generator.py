@@ -359,11 +359,6 @@ def genTemplate(topcut):
 def genTemplateInstagram(topcut):
     backgroundPath = os.path.join("colors", topcut.palette.value, "IG", "solid_background.png")
 
-    is_toronto = topcut.tour_name.lower().startswith("[toronto]")
-    if is_toronto:
-        backgroundPath = os.path.join("instagramMode", "solid_background_vgc_IG_toronto.png")
-        topcut.tour_name = topcut.tour_name[9:].strip()  # Remove "[Toronto]" from the tournament name
-
     background = Image.open(os.path.join(SOURCE_PATH, backgroundPath))
     background = background.convert("RGBA")
     w = background.size[0]
