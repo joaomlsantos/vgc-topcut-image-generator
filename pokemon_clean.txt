@@ -1364,3 +1364,5 @@ garchomp-mega-z|0445_02|Dragon|Null
 lucario-mega-z|0448_02|Fighting|Steel
 golisopod-mega|0768_01|Bug|Steel
 baxcalibur-mega|0998_01|Dragon|Ice
+heatran-mega|0485_01|Fire|Steel
+tatsugiri-mega|0978_03|Dragon|Water
